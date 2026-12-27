@@ -30,6 +30,7 @@ project:
   - title: Front matter
     children:
     - file: front/license.md
+      searchable: false
     - file: front/about-the-authors.md
     - file: front/acknowledgements.md
     - file: front/dedication.md
@@ -51,8 +52,11 @@ project:
     children:
     - file: appendices/appendix.md
   - file: SOURCES.md
+    searchable: false
   - file: image-credits.md
+    searchable: false
   - file: FIGURE-AUDIT.md
+    searchable: false
   numbering:
     headings: false
     equations: false
