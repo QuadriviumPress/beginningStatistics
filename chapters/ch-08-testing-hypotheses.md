@@ -2,6 +2,8 @@
 
 # Chapter 8 Testing Hypotheses
 
+Exercises by section · [8.1](#practice-8-1) · [8.2](#practice-8-2) · [8.3](#practice-8-3) · [8.4](#practice-8-4) · [8.5](#practice-8-5)
+
 A manufacturer of emergency equipment asserts that a respirator that it makes delivers pure air for 75 minutes on average. A government regulatory agency is charged with testing such claims, in this case to verify that the average time is not less than 75 minutes. To do so it would select a random sample of respirators, compute the mean time that they deliver pure air, and compare that mean to the asserted time 75 minutes.
 
 In the sampling that we have studied so far the goal has been to estimate a population parameter. But the sampling done by the government agency has a somewhat different objective, not so much to *estimate* the population mean *μ* as to *test* an assertion---or a hypothesis[^stats-1]---about it, namely, whether it is as large as 75 or not. The agency is not necessarily interested in the actual value of *μ*, just whether it is as claimed. Their sampling is done to perform a test of hypotheses, the subject of this chapter.
@@ -304,6 +306,7 @@ The procedure that we have outlined in this section is called the "Critical Valu
 
 ````````````
 
+(practice-8-1)=
 ### Exercises
 
 1.  State the null and alternative hypotheses for each of the following situations. (That is, identify the correct number $\mathit{\mu}_{0}$ and write $H_{0}:\mathit{\mu} = \mathit{\mu}_{0}$ and the appropriate analogous expression for *H<sub>a</sub>*.)
@@ -468,6 +471,7 @@ Figure 8.6 Rejection Region and Test Statistic for [Note 8.28 \"Example 5\"](/ch
 
 ````````````
 
+(practice-8-2)=
 ### Exercises
 
 ### Basic
@@ -842,6 +846,7 @@ Figure 8.10 Test Statistic for [Note 8.38 \"Example 9\"](/chapters/ch-08-testing
 
 ````````````
 
+(practice-8-3)=
 ### Exercises
 
 ### Basic
@@ -1088,6 +1093,7 @@ To perform the test in [Note 8.43 \"Example 11\"](/chapters/ch-08-testing-hypoth
 
 ````````````
 
+(practice-8-4)=
 ### Exercises
 
 ### Basic
@@ -1466,6 +1472,7 @@ Figure 8.18 *P*-Value for [Note 8.50 \"Example 15\"](/chapters/ch-08-testing-hyp
 
 ````````````
 
+(practice-8-5)=
 ### Exercises
 
 ### Basic

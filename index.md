@@ -4,7 +4,7 @@ Statistics begins with questions about the world: What is typical? How much do o
 
 This book develops the tools to answer those questions, from organizing a small data set to estimating population characteristics, testing hypotheses, and fitting a regression line. Worked examples introduce each method, followed by practice exercises and the source edition’s selected answers.
 
-## Reading the book
+## Start reading
 
 Begin with [Introduction](chapters/ch-01-introduction.md), then work through [Descriptive Statistics](chapters/ch-02-descriptive-statistics.md) and [Basic Concepts of Probability](chapters/ch-03-basic-concepts-of-probability.md). The remaining chapters develop random variables, sampling, estimation, hypothesis testing, two-sample methods, regression, and chi-square and F-tests.
 

@@ -1,5 +1,7 @@
 # Chapter 10 Correlation and Regression
 
+Exercises by section · [10.1](#practice-10-1) · [10.2](#practice-10-2) · [10.3](#practice-10-3) · [10.4](#practice-10-4) · [10.5](#practice-10-5) · [10.6](#practice-10-6) · [10.7](#practice-10-7) · [10.8](#practice-10-8)
+
 Our interest in this chapter is in situations in which we can associate to each element of a population or sample two measurements *x* and *y*, particularly in the case that it is of interest to use the value of *x* to predict the value of *y*. For example, the population could be the air in automobile garages, *x* could be the electrical current produced by an electrochemical reaction taking place in a carbon monoxide meter, and *y* the concentration of carbon monoxide in the air. In this chapter we will learn statistical methods for analyzing the relationship between variables *x* and *y* in this context.
 
 A list of all the formulas that appear anywhere in this chapter is collected in the last section for ease of reference.
@@ -77,6 +79,7 @@ In this chapter we will analyze situations in which variables *x* and *y* exhibi
 
 ````````````
 
+(practice-10-1)=
 ### Exercises
 
 ### Basic
@@ -407,6 +410,7 @@ The number $r = 0.868$ quantifies what is visually apparent from [Figure 10.2 \"
 
 ````````````
 
+(practice-10-2)=
 ### Exercises
 
 ### Basic
@@ -852,6 +856,7 @@ Fortunately, the three assumptions do not need to hold exactly in order for the 
 
 ````````````
 
+(practice-10-3)=
 ### Exercises
 
 ###
@@ -1328,6 +1333,7 @@ $$SSE = SS_{yy} - {\hat{\mathit{\beta}}}_{1}SS_{xy} = 87.781 - (\text{-}2.05)(\t
 
 ````````````
 
+(practice-10-4)=
 ### Exercises
 
 ### Basic
@@ -1755,6 +1761,7 @@ Figure 10.10 Rejection Region and Test Statistic for [Note 10.34 \"Example 9\"](
 
 ````````````
 
+(practice-10-5)=
 ### Exercises
 
 ### Basic
@@ -1995,6 +2002,7 @@ The coefficient of determination *r*<sup>2</sup> can always be computed by squar
 
 ````````````
 
+(practice-10-6)=
 ### Exercises
 
 ### Basic
@@ -2227,6 +2235,7 @@ Note what an enormous difference the presence of the extra number 1 under the sq
 
 ````````````
 
+(practice-10-7)=
 ### Exercises
 
 ### Basic
@@ -2790,6 +2799,7 @@ or about 49%. Thus although there is a significant correlation between attendanc
 
 ````````````
 
+(practice-10-8)=
 ### Exercises
 
 The exercises in this section are unrelated to those in previous sections.

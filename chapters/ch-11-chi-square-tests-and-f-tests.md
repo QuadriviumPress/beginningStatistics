@@ -2,6 +2,8 @@
 
 # Chapter 11 Chi-Square Tests and *F*-Tests
 
+Exercises by section · [11.1](#practice-11-1) · [11.2](#practice-11-2) · [11.3](#practice-11-3) · [11.4](#practice-11-4)
+
 In previous chapters you saw how to test hypotheses concerning population means and population proportions. The idea of testing hypotheses can be extended to many other situations that involve different parameters and use different test statistics. Whereas the standardized test statistics that appeared in earlier chapters followed either a normal or Student *t*-distribution, in this chapter the tests will involve two other very common and useful distributions, the chi-square and the *F*-distributions. The chi-square distribution[^stats-1] arises in tests of hypotheses concerning the independence of two random variables and concerning whether a discrete random variable follows a specified distribution. The *F*-distribution[^stats-2] arises in tests of hypotheses concerning whether or not two population variances are equal and concerning whether or not three or more population means are equal.
 
 ## 11.1 Chi-Square Tests for Independence
@@ -644,6 +646,7 @@ Figure 11.4 [Note 11.9 \"Example 1\"](/chapters/ch-11-chi-square-tests-and-f-tes
 
 ````````````
 
+(practice-11-1)=
 ### Exercises
 
 ### Basic
@@ -1423,6 +1426,7 @@ Figure 11.6 [Note 11.15 \"Example 2\"](/chapters/ch-11-chi-square-tests-and-f-te
 
 ````````````
 
+(practice-11-2)=
 ### Exercises
 
 ### Basic
@@ -2299,6 +2303,7 @@ Figure 11.11 Rejection Region and Test Statistic for [Note 11.28 \"Example 7\"](
 
 ````````````
 
+(practice-11-3)=
 ### Exercises
 
 ### Basic
@@ -3003,6 +3008,7 @@ It is important to note that, if the null hypothesis of equal population means i
 
 ````````````
 
+(practice-11-4)=
 ### Exercises
 
 ### Basic

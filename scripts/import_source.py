@@ -55,6 +55,30 @@ def clean_math(match):
     return value
 
 
+def add_review_links(text, path):
+    """Link repeated exercise headings by section, including gaps in the sequence."""
+    if path.parent.name != 'chapters':
+        return text
+    links = []
+    lines = text.splitlines()
+    section = None
+    for i, line in enumerate(lines):
+        match = re.match(r'^## (\d+\.\d+) ', line)
+        if match:
+            section = match[1]
+        if line == '### Exercises':
+            if not section:
+                raise ValueError(f'Unmatched exercise set in {path}')
+            target = 'practice-' + section.replace('.', '-')
+            links.append(f'[{section}](#{target})')
+            lines[i] = f'({target})=\n{line}'
+            section = None
+    if not links:
+        raise ValueError(f'No exercise sets in {path}')
+    nav = 'Exercises by section · ' + ' · '.join(links)
+    return re.sub(r'^# .+$', lambda m: m[0] + '\n\n' + nav, '\n'.join(lines) + '\n', count=1, flags=re.M)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('source', type=Path, help='Extracted upstream repository')
@@ -338,6 +362,7 @@ def main():
         text = apply_content_corrections(text)
         target = ROOT / entry['file']
         target.parent.mkdir(parents=True, exist_ok=True)
+        text = add_review_links(text, target)
         target.write_text(text)
         archive = ROOT / 'source' / entry['source']
         archive.parent.mkdir(parents=True, exist_ok=True)

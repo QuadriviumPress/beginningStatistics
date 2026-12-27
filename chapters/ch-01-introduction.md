@@ -2,6 +2,8 @@
 
 # Chapter 1 Introduction
 
+Exercises by section · [1.1](#practice-1-1) · [1.3](#practice-1-3)
+
 In this chapter we will introduce some basic terminology and lay the groundwork for the course. We will explain in general terms what statistics and probability are and the problems that these two areas of study are designed to solve.
 
 ## 1.1 Basic Definitions and Concepts
@@ -85,6 +87,7 @@ Figure 1.1 The Grand Picture of Statistics
 
 ````````````
 
+(practice-1-1)=
 ### Exercises
 
 1.  Explain what is meant by the term *population*.
@@ -270,6 +273,7 @@ The data frequency table is especially convenient when data sets are large and t
 
 ````````````
 
+(practice-1-3)=
 ### Exercises
 
 1.  List all the measurements for the data set represented by the following data frequency table.

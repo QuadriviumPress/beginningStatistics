@@ -2,6 +2,8 @@
 
 # Chapter 4 Discrete Random Variables
 
+Exercises by section · [4.1](#practice-4-1) · [4.2](#practice-4-2) · [4.3](#practice-4-3)
+
 It is often the case that a number is naturally associated to the outcome of a random experiment: the number of boys in a three-child family, the number of defective light bulbs in a case of 100 bulbs, the length of time until the next customer arrives at the drive-through window at a bank. Such a number varies from trial to trial of the corresponding experiment, and does so in a way that cannot be predicted with certainty; hence, it is called a *random variable*. In this chapter and the next we study such variables.
 
 (src-fwk-shafer-ch04-s01)=
@@ -66,6 +68,7 @@ The examples in the table are typical in that discrete random variables typicall
 
 ````````````
 
+(practice-4-1)=
 ### Exercises
 
 ### Basic
@@ -412,6 +415,7 @@ Solution:
 
 ````````````
 
+(practice-4-2)=
 ### Exercises
 
 ### Basic
@@ -1027,6 +1031,7 @@ Let *X* denote the number of service calls today on which the part is required. 
 
 ````````````
 
+(practice-4-3)=
 ### Exercises
 
 ### Basic

@@ -2,6 +2,8 @@
 
 # Chapter 6 Sampling Distributions
 
+Exercises by section · [6.1](#practice-6-1) · [6.2](#practice-6-2) · [6.3](#practice-6-3)
+
 A statistic, such as the sample mean or the sample standard deviation, is a number computed from a sample. Since a sample is random, every statistic is a random variable: it varies from sample to sample in a way that cannot be predicted with certainty. As a random variable it has a mean, a standard deviation, and a probability distribution. The probability distribution of a statistic is called its sampling distribution[^stats-1]. Typically sample statistics are not ends in themselves, but are computed in order to estimate the corresponding population parameters, as illustrated in the grand picture of statistics presented in [Figure 1.1 \"The Grand Picture of Statistics\"](/chapters/ch-01-introduction.md#src-fwk-shafer-ch01-s01-f01) in [Chapter 1 \"Introduction\"](/chapters/ch-01-introduction.md#src-fwk-shafer-ch01).
 
 This chapter introduces the concepts of the mean, the standard deviation, and the sampling distribution of a sample statistic, with an emphasis on the sample mean $\overset{-}{\mathit{x}}.$
@@ -141,6 +143,7 @@ $$\mathit{\mu}_{\overset{-}{\mathit{X}}} = \mathit{\mu} = \$ 13,525\quad\text{an
 
 ````````````
 
+(practice-6-1)=
 ### Exercises
 
 1.  Random samples of size 225 are drawn from a population with mean 100 and standard deviation 20. Find the mean and standard deviation of the sample mean.
@@ -381,6 +384,7 @@ Solution
 
 ````````````
 
+(practice-6-2)=
 ### Exercises
 
 ### Basic
@@ -694,6 +698,7 @@ Solution
 
 ````````````
 
+(practice-6-3)=
 ### Exercises
 
 ### Basic

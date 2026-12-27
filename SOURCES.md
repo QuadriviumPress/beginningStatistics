@@ -47,3 +47,5 @@ The preserved archive contains no companion spreadsheets for the exercises label
 ## Template code
 
 The build configuration, PWA shell, and tooling originate in the QuadriviumPress MyST template. The MIT notice is retained in [LICENSE-CODE](LICENSE-CODE). The book-specific histogram-and-curve SVG branding is original QuadriviumPress artwork under CC BY-NC-SA 3.0.
+
+The web edition adds internal navigation links to existing section exercises. The importer preserves these links without changing the questions or answers.

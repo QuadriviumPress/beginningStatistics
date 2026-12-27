@@ -2,6 +2,8 @@
 
 # Chapter 9 Two-Sample Problems
 
+Exercises by section · [9.1](#practice-9-1) · [9.2](#practice-9-2) · [9.3](#practice-9-3) · [9.4](#practice-9-4) · [9.5](#practice-9-5)
+
 The previous two chapters treated the questions of estimating and making inferences about a parameter of a single population. In this chapter we consider a comparison of parameters that belong to two different populations. For example, we might wish to compare the average income of all adults in one region of the country with the average income of those in another region, or we might wish to compare the proportion of all men who are vegetarians with the proportion of all women who are vegetarians.
 
 We will study construction of confidence intervals and tests of hypotheses in four situations, depending on the parameter of interest, the sizes of the samples drawn from each of the populations, and the method of sampling. We also examine sample size considerations.
@@ -185,6 +187,7 @@ Figure 9.3 *P*-Value for [Note 9.7 \"Example 3\"](/chapters/ch-09-two-sample-pro
 
 ````````````
 
+(practice-9-1)=
 ### Exercises
 
 ### Basic
@@ -835,6 +838,7 @@ The first three steps are identical to those in [Note 9.13 \"Example 5\"](/chapt
 
 ````````````
 
+(practice-9-2)=
 ### Exercises
 
 ### Basic
@@ -1437,6 +1441,7 @@ If the sample is large (meaning that *n* ≥ 30) then in the formula for the con
 
 ````````````
 
+(practice-9-3)=
 ### Exercises
 
 ### Basic
@@ -2063,6 +2068,7 @@ Finally a common misuse of the formulas given in this section must be mentioned.
 
 ````````````
 
+(practice-9-4)=
 ### Exercises
 
 ### Basic
@@ -2566,6 +2572,7 @@ Confidence level 98% means that $\alpha = 1 - 0.98 = 0.02$ so $\left. \alpha/ 2 
 
 ````````````
 
+(practice-9-5)=
 ### Exercises
 
 ### Basic

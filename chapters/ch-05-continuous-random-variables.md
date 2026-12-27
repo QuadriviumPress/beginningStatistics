@@ -2,6 +2,8 @@
 
 # Chapter 5 Continuous Random Variables
 
+Exercises by section · [5.1](#practice-5-1) · [5.2](#practice-5-2) · [5.3](#practice-5-3) · [5.4](#practice-5-4)
+
 As discussed in [Section 4.1 \"Random Variables\"](/chapters/ch-04-discrete-random-variables.md#src-fwk-shafer-ch04-s01) in [Chapter 4 \"Discrete Random Variables\"](/chapters/ch-04-discrete-random-variables.md#src-fwk-shafer-ch04), a random variable is called *continuous* if its set of possible values contains a whole interval of decimal numbers. In this chapter we investigate such random variables.
 
 ## 5.1 Continuous Random Variables
@@ -164,6 +166,7 @@ We will learn how to compute other probabilities in the next two sections.
 
 ````````````
 
+(practice-5-1)=
 ### Exercises
 
 ### Basic
@@ -425,6 +428,7 @@ Solution:
 
 ````````````
 
+(practice-5-2)=
 ### Exercises
 
 ###
@@ -657,6 +661,7 @@ The proportion of all *CEE* scores that exceed 650 is 0.0099, hence 0.99% or abo
 
 ````````````
 
+(practice-5-3)=
 ### Exercises
 
 ### Basic
@@ -1045,6 +1050,7 @@ A boy has an average finishing time if he runs the course with a time between 26
 
 ````````````
 
+(practice-5-4)=
 ### Exercises
 
 ### Basic

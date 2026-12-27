@@ -2,6 +2,8 @@
 
 # Chapter 3 Basic Concepts of Probability
 
+Exercises by section · [3.1](#practice-3-1) · [3.2](#practice-3-2) · [3.3](#practice-3-3)
+
 Suppose a polling organization questions 1,200 voters in order to estimate the proportion of all voters who favor a particular bond issue. We would expect the proportion of the 1,200 voters in the survey who are in favor to be close to the proportion of all voters who are in favor, but this need not be true. There is a degree of randomness associated with the survey result. If the survey result is highly likely to be close to the true proportion, then we have confidence in the survey result. If it is not particularly likely to be close to the population proportion, then we would perhaps not take the survey result too seriously. The likelihood that the survey proportion is close to the population proportion determines our confidence in the survey result. For that reason, we would like to be able to compute that likelihood. The task of computing it belongs to the realm of probability, which we study in this chapter.
 
 ## 3.1 Sample Spaces, Events, and Their Probabilities
@@ -257,6 +259,7 @@ Now the sample space is $S = \left\{ {wm,bm,hm,am,om,wf,bf,hf,af,of} \right\}.$ 
 
 ````````````
 
+(practice-3-1)=
 ### Exercises
 
 ### Basic
@@ -900,6 +903,7 @@ When information is presented in a two-way classification table it is typically 
 
 ````````````
 
+(practice-3-2)=
 ### Exercises
 
 ### Basic
@@ -1703,6 +1707,7 @@ As this example shows, finding the probability for each branch is fairly straigh
 
 ````````````
 
+(practice-3-3)=
 ### Exercises
 
 ### Basic

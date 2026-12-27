@@ -2,6 +2,8 @@
 
 # Chapter 2 Descriptive Statistics
 
+Exercises by section · [2.1](#practice-2-1) · [2.2](#practice-2-2) · [2.3](#practice-2-3) · [2.4](#practice-2-4) · [2.5](#practice-2-5)
+
 As described in [Chapter 1 \"Introduction\"](/chapters/ch-01-introduction.md#src-fwk-shafer-ch01), statistics naturally divides into two branches, descriptive statistics and inferential statistics. Our main interest is in inferential statistics, as shown in [Figure 1.1 \"The Grand Picture of Statistics\"](/chapters/ch-01-introduction.md#src-fwk-shafer-ch01-s01-f01) in [Chapter 1 \"Introduction\"](/chapters/ch-01-introduction.md#src-fwk-shafer-ch01). Nevertheless, the starting point for dealing with a collection of data is to organize, display, and summarize it effectively. These are the objectives of descriptive statistics, the topic of this chapter.
 
 ## 2.1 Three Popular Data Displays
@@ -109,6 +111,7 @@ Figure 2.6 A Very Fine Relative Frequency Histogram
 
 ````````````
 
+(practice-2-1)=
 ### Exercises
 
 ### Basic
@@ -684,6 +687,7 @@ The mean, the median, and the mode each answer the question "Where is the center
 
 ````````````
 
+(practice-2-2)=
 ### Exercises
 
 ### Basic
@@ -1172,6 +1176,7 @@ The range, the standard deviation, and the variance each give a quantitative ans
 
 ````````````
 
+(practice-2-3)=
 ### Exercises
 
 ### Basic
@@ -1601,6 +1606,7 @@ $$\begin{array}{rrc}
 
 ````````````
 
+(practice-2-4)=
 ### Exercises
 
 ### Basic
@@ -2297,6 +2303,7 @@ Solution:
 
 ````````````
 
+(practice-2-5)=
 ### Exercises
 
 ### Basic
