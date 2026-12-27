@@ -5,5 +5,7 @@
     "sources": false,
     "image-credits": false,
     "figure-audit": false
-  }
+  },
+  "maxWebBytes": 28000000,
+  "maxExportBytes": 1000000
 }
