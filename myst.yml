@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   title: Beginning Statistics
   short_title: Beginning Statistics
@@ -18,13 +20,6 @@ project:
   - hypothesis testing
   - regression
   - open textbook
-  error_rules:
-  - rule: link-resolves
-    severity: ignore
-    keys:
-    - '{http,https}://**'
-  - rule: doi-link-valid
-    severity: ignore
   toc:
   - file: index.md
   - title: Front matter
@@ -63,7 +58,6 @@ project:
     figures: false
     tables: false
 site:
-  template: book-theme
   title: Beginning Statistics
   options:
     favicon: images/favicon.svg
