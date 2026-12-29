@@ -38,6 +38,8 @@ The inline equation image after Section 8.5's conditions (`712af0ac`) is a formu
 - **American spelling:** Modelling/modelling → Modeling/modeling; travellers/travelling; judgement; Acknowledgements → Acknowledgments (filename `front/acknowledgements.md` kept as the source slug); cancelling → canceling.
 - **Truncated xref titles** already broken in the 2012 HTML restored for Figures 7.5, 10.6, 11.1, 11.7 and the Chapter 11 self-reference. Other titles that drop inline math (`Critical Values of `, and similar) remain as in the source archive.
 
+**2026-12-29:** The answer to Section 1.1, Exercise 15 gave the sample proportion as 0.1. It now gives 0.11, the value used in the exercise.
+
 No third-party simulations or interactive activities are embedded. The template provides navigation, search, and offline access to previously visited pages.
 
 ## Missing companion data

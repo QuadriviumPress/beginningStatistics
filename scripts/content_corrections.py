@@ -19,6 +19,10 @@ EXACT_REPLACEMENTS: list[tuple[str, str]] = [
     ('deciaml place', 'decimal place'),
     ('predominately rural', 'predominantly rural'),
 
+    # --- Answers that disagree with their exercise ---
+    # Section 1.1, Exercise 15: the exercise rounds 145/1320 to 0.11.
+    ('The proportion computed from the sample, 0.1.', 'The proportion computed from the sample, 0.11.'),
+
     # --- Doubled words ---
     ('to to note', 'to note'),
     ('all all households', 'all households'),

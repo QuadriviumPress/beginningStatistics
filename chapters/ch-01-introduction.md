@@ -202,7 +202,7 @@ Figure 1.1 The Grand Picture of Statistics
 
 15. 1.  All adults in the region.
     2.  The proportion of the adults in the region who have never married.
-    3.  The proportion computed from the sample, 0.1.
+    3.  The proportion computed from the sample, 0.11.
     4.  No, not exactly, but we know the approximate value of the proportion.
 
 16. &nbsp;
