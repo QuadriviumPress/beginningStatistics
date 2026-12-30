@@ -27,6 +27,8 @@ npm run import:source -- /path/to/beginning-statistics
 
 ## Intentional differences
 
+- Print exports: `build:exports`, `build:pdf`, `build:docx`.
+
 - Eleven combined chapters live in `chapters/ch-NN-slug.md`, four front pages in `front/`, and the statistical reference appendix in `appendices/`.
 - `import:source` requires Python 3, Beautiful Soup, PyYAML, and pandoc. Builds and verifiers use Node and the Python standard library.
 - Source HTML, checksums, counts, local assets, and provenance are recorded in `source/manifest.json`. Only combined chapters are archived; section URLs resolve to their local chapter targets.

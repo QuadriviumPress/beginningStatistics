@@ -1296,7 +1296,7 @@ lie wholly within the interval $\lbrack 0,1\rbrack.$
 
 ````````````{important} Standardized Test Statistic for Large Sample Hypothesis Tests Concerning a Single Population Proportion
 
-``````{figure} /images/section_12/712af0acd2af8708bb893a1ac9293858.jpg
+``````{figure} /images/section_12/712af0acd2af8708bb893a1ac9293858.avif
 :alt: Statistical diagram: lie wholly within the interval [ 0,1 ] .
 :name: src-fwk-shafer-ch08-s05-fx01
 

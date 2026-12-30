@@ -13,6 +13,12 @@ project:
   license: CC-BY-NC-SA-3.0
   open_access: true
   github: QuadriviumPress/beginningStatistics
+  thumbnail: images/social-card.png
+  subject: Statistics
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
   keywords:
   - statistics
   - probability
@@ -20,6 +26,68 @@ project:
   - hypothesis testing
   - regression
   - open textbook
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/beginning-statistics.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/beginning-statistics.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/beginning-statistics.pdf
+      articles:
+        - title: "Front matter"
+          level: -1
+        - file: front/about-the-authors.md
+          level: 0
+        - file: front/acknowledgements.md
+          level: 0
+        - file: front/dedication.md
+          level: 0
+        - file: front/preface.md
+          level: 0
+        - title: "Chapters"
+          level: -1
+        - file: chapters/ch-01-introduction.md
+          level: 0
+        - file: chapters/ch-02-descriptive-statistics.md
+          level: 0
+        - file: chapters/ch-03-basic-concepts-of-probability.md
+          level: 0
+        - file: chapters/ch-04-discrete-random-variables.md
+          level: 0
+        - file: chapters/ch-05-continuous-random-variables.md
+          level: 0
+        - file: chapters/ch-06-sampling-distributions.md
+          level: 0
+        - file: chapters/ch-07-estimation.md
+          level: 0
+        - file: chapters/ch-08-testing-hypotheses.md
+          level: 0
+        - file: chapters/ch-09-two-sample-problems.md
+          level: 0
+        - file: chapters/ch-10-correlation-and-regression.md
+          level: 0
+        - file: chapters/ch-11-chi-square-tests-and-f-tests.md
+          level: 0
+        - title: "Appendix"
+          level: -1
+        - file: appendices/appendix.md
+          level: 0
+        - file: FIGURE-AUDIT.md
+          level: 0
   abbreviations:
     IQR: interquartile range
     SSE: sum of squared errors
@@ -79,3 +147,5 @@ site:
     url: /sources
   - title: Image credits
     url: /image-credits
+  - title: Contribute
+    url: https://github.com/QuadriviumPress/beginningStatistics/issues/new?labels=correction

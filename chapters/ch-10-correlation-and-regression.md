@@ -394,7 +394,7 @@ $$\begin{array}{ll}
 
 so that
 
-``````{figure} /images/section_14/45503cd320cecacf3aba836f49bab78e.jpg
+``````{figure} /images/section_14/45503cd320cecacf3aba836f49bab78e.avif
 :alt: Statistical diagram: so that
 :name: src-fwk-shafer-ch10-s02-fx01
 
