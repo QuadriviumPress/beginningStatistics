@@ -20,6 +20,10 @@ project:
   - hypothesis testing
   - regression
   - open textbook
+  abbreviations:
+    IQR: interquartile range
+    SSE: sum of squared errors
+    MSE: mean square error
   toc:
   - file: index.md
   - title: Front matter
@@ -60,6 +64,7 @@ project:
 site:
   title: Beginning Statistics
   options:
+    outline_maxdepth: 2
     favicon: images/favicon.svg
     logo: images/logo.svg
     logo_dark: images/logo-dark.svg
