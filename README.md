@@ -55,3 +55,10 @@ The preserved archive does not include the companion spreadsheets used by “Lar
 - `.github/`: shared CI, dependency updates, and Pages deployment configuration.
 
 The [GitHub repository](https://github.com/QuadriviumPress/beginningStatistics) publishes the [online textbook](https://quadriviumpress.com/beginningStatistics/) through GitHub Pages. Every push to `main` runs the strict checks before publication. The book is registered in bindery’s catalog and the public QuadriviumPress book listings.
+
+## Original HTML
+
+`source/originals.zip` holds the combined pages and index recorded in
+`source/manifest.json`. Inspect a page with `unzip -p source/originals.zip index.html`.
+Edit the MyST files for this edition. The importer recreates the archive from
+the upstream checkout and still requires its original asset directories.
