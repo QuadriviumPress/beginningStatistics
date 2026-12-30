@@ -21,6 +21,8 @@ import re
 from html import escape
 from pathlib import Path
 
+from svg_shapes import SvgShapes
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'images' / 'redrawn'
 
@@ -224,12 +226,11 @@ def plain(markup):
 
 # --- drawing -------------------------------------------------------------------
 
-class Drawing:
+class Drawing(SvgShapes):
+    coordinate_format = ".1f"
+
     def __init__(self, width, height):
         self.width, self.height, self.parts = width, height, []
-
-    def add(self, value):
-        self.parts.append(value)
 
     def text(self, x, y, markup, size=FONT, anchor='middle', color=INK):
         self.add(f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" text-anchor="{anchor}" '
@@ -241,19 +242,16 @@ class Drawing:
                  f'text-anchor="middle" fill="{color}" xml:space="preserve">{tspans(markup, size)}</text>')
 
     def rect(self, x, y, w, h, stroke=INK, fill='none', width=1.6):
-        self.add(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{fill}" '
-                 f'stroke="{stroke}" stroke-width="{width}"/>')
+        super().rect(x, y, w, h, fill=fill, stroke=stroke, width=width)
 
     def circle(self, x, y, r, fill=INK, stroke='none', width=0):
-        self.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{fill}" stroke="{stroke}" stroke-width="{width}"/>')
+        super().circle(x, y, r, fill=fill, stroke=stroke, width=width)
 
     def line(self, x1, y1, x2, y2, color=INK, width=1.6, dash=None):
-        extra = f' stroke-dasharray="{dash}"' if dash else ''
-        self.add(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" '
-                 f'stroke="{color}" stroke-width="{width}"{extra}/>')
+        super().line(x1, y1, x2, y2, color=color, width=width, dash=dash)
 
     def path(self, d, fill='none', stroke='none', width=0):
-        self.add(f'<path d="{d}" fill="{fill}" stroke="{stroke}" stroke-width="{width}" stroke-linejoin="round"/>')
+        super().path(d, fill=fill, stroke=stroke, width=width, join="round")
 
     def star(self, x, y, r=11):
         pts = []
@@ -1398,7 +1396,7 @@ class Skew(Axes):
 
 def skew_test(spec):
     """A chi-square or F test drawn with the true density for its degrees of freedom."""
-    W, size = 1000, FONT
+    W = 1000
     top = spec.get('top', 30)
     has_line = 'bars' in spec
     d = Drawing(W, top + 300 + (230 if has_line else 90))
