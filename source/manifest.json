@@ -158,7 +158,7 @@
       "answers": 88,
       "list_items": 493,
       "source_sha256": "e3d7b85d0edeb5ba6275d4007a0ac3532aef4a7f80b85f4347eae85895d1d146",
-      "markdown_sha256": "aa7e24624e39222dc4f9a627f5177d318e753824360b0e910439becfe16f2539"
+      "markdown_sha256": "80107cba9cf4652a7e79788b2548c5b70c5efce9298184b8250095f2b18d1d2d"
     },
     {
       "source": "s13-two-sample-problems.html",
@@ -184,7 +184,7 @@
       "answers": 161,
       "list_items": 697,
       "source_sha256": "fa4ee3df1f97cc24b2682a79e0a10dbbe1e58ea01e655e71f37d7ca41b5a461e",
-      "markdown_sha256": "6b624433506386af0976fa2fcba952b5e2f524419ad02680d90ed94eacaee055"
+      "markdown_sha256": "50ecdc1514b68be17788f608c0432bb96ba4c921413415b7f0dbcc59dd00ff55"
     },
     {
       "source": "s15-chi-square-tests-and-f-tests.html",
@@ -210,7 +210,7 @@
       "answers": 0,
       "list_items": 0,
       "source_sha256": "cf1fb05db56f968120c8378d25ad44f37eaff81eb44106b40d704122dcc67379",
-      "markdown_sha256": "edd13258f7ef85460ce2b973e94d44eaf38a91e50726fdd247a19bd55cd94393"
+      "markdown_sha256": "f9f872b13aeb5e834ac48f4da770b76f3873c775f616721576e7f114114a1de8"
     }
   ],
   "assets": {
@@ -2185,5 +2185,67 @@
       "source": "https://2012books.lardbucket.org/books/beginning-statistics/s16-appendix.html"
     }
   },
-  "source_link_fallbacks": []
+  "source_link_fallbacks": [],
+  "web_assets": {
+    "images/section_12/712af0acd2af8708bb893a1ac9293858.avif": {
+      "source": "images/section_12/712af0acd2af8708bb893a1ac9293858.jpg",
+      "sha256": "e85df495533dad84152bb62d49f53a0e315953f5bc0c7029f48dac41450a11a2"
+    },
+    "images/section_14/45503cd320cecacf3aba836f49bab78e.avif": {
+      "source": "images/section_14/45503cd320cecacf3aba836f49bab78e.jpg",
+      "sha256": "e0e5d4dc39eadaab9b05e2dff9598090f48cbe24d763934e6e06b098a63e33fe"
+    },
+    "images/section_16/ea811779befdcd5050e9b16cd940ff9a.avif": {
+      "source": "images/section_16/ea811779befdcd5050e9b16cd940ff9a.jpg",
+      "sha256": "b424cd0d52bbca134ee2fc4c8f93f302d1e2ea9d2ffa383d276369f37925127a"
+    },
+    "images/section_16/f85c609bb3d84e64f37160c5b8c877f4.avif": {
+      "source": "images/section_16/f85c609bb3d84e64f37160c5b8c877f4.jpg",
+      "sha256": "a3ca0b2d5a1692dd48971800f93d9f8042dbd742a81e2eeb70e7d916d5c12ddb"
+    },
+    "images/section_16/91198b1a00fc9419a16cb878742febdd.avif": {
+      "source": "images/section_16/91198b1a00fc9419a16cb878742febdd.jpg",
+      "sha256": "8735c5dba6172879631e5595edf179839c2130c3a68e49d3b5b903198f9e53c1"
+    },
+    "images/section_16/31ee28bae3679f168f408b623ed2e905.avif": {
+      "source": "images/section_16/31ee28bae3679f168f408b623ed2e905.jpg",
+      "sha256": "a1b407ce456c52eae45de05726a958088183e24f9209d19768e371c0faca523b"
+    },
+    "images/section_16/1a40de802133204c4e8f1786386a46a1.avif": {
+      "source": "images/section_16/1a40de802133204c4e8f1786386a46a1.jpg",
+      "sha256": "c427e9dcfa91f6ff1c4773892a46c1c26e426525084a54e5661a301d1a53f184"
+    },
+    "images/section_16/8fc5ec4e97cfcce5d3ecba84e60c61e8.avif": {
+      "source": "images/section_16/8fc5ec4e97cfcce5d3ecba84e60c61e8.jpg",
+      "sha256": "3b23e1a04f4a54eda6b2555cde72ad8b1fd802d95f52e00cc7046b4152c97e65"
+    },
+    "images/section_16/bc7fed0330e164f283bbf8d28a5c11c1.avif": {
+      "source": "images/section_16/bc7fed0330e164f283bbf8d28a5c11c1.jpg",
+      "sha256": "09f521f57a4c449907ed6a16aeffa4953dd9a19ba6ed3970791ddd306c204974"
+    },
+    "images/section_16/b56854383279b62160a0aef4168f9851.avif": {
+      "source": "images/section_16/b56854383279b62160a0aef4168f9851.jpg",
+      "sha256": "93d4049cb18bad6de21cd5d3380e49be0fb4a185a27bfc61de9e40b86352908f"
+    },
+    "images/section_16/c1476aa119fc26077689c9531a05280a.avif": {
+      "source": "images/section_16/c1476aa119fc26077689c9531a05280a.jpg",
+      "sha256": "082ad6f9e68b7cecd22aaaefd78bfb28733dbb32a82f35438b502b89f808a206"
+    },
+    "images/section_16/110e143485cf55aab443e7f177ce5d61.avif": {
+      "source": "images/section_16/110e143485cf55aab443e7f177ce5d61.jpg",
+      "sha256": "b6bc606315f2419b90ccbf260cf81201317c735ed3b59345b0c02857ba4191a9"
+    },
+    "images/section_16/518648b2db60aace3a31cb63249f8762.avif": {
+      "source": "images/section_16/518648b2db60aace3a31cb63249f8762.jpg",
+      "sha256": "7e9c0f3bf40c018393702e455e5b8ca21a56581cd5fb1fc18eae46c5293fc357"
+    },
+    "images/section_16/afb3464254858fdf9152c433ace58d9f.avif": {
+      "source": "images/section_16/afb3464254858fdf9152c433ace58d9f.jpg",
+      "sha256": "5ff38690463a244ce085fe0ed45e26fcca789b02af6ae7cfb11ec5f9bda0bda5"
+    },
+    "images/section_16/1b5cc222fb775e16f40710fcb6c9b73b.avif": {
+      "source": "images/section_16/1b5cc222fb775e16f40710fcb6c9b73b.jpg",
+      "sha256": "75a3cd4c34cf25703903d9d196db4d131528afe9deb0576eb76ed09c8bb9ea6c"
+    }
+  }
 }

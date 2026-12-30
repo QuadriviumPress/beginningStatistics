@@ -19,3 +19,10 @@ Exercises headed “Large Data Set Exercises” refer to companion spreadsheets 
 ```
 
 The text is available under [CC BY-NC-SA 3.0](front/license.md).
+
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->

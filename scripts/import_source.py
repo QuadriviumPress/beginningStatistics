@@ -5,6 +5,7 @@ import hashlib
 import json
 import re
 from source_archive import preserve_pages
+from web_images import use_web_images
 from pathlib import Path
 from indexed_html import (
     clean_math_text, convert_tables, discover_pages, label, pandoc, rewrite_links,
@@ -77,7 +78,7 @@ def main():
     manifest = {'upstream': UPSTREAM, 'revision': REVISION,
                 'archive_sha256': '85db542c75ca7543532329829571d59a332068fd6922751c6cde51630431f7eb',
                 'index_sha256': hashlib.sha256((source / 'index.html').read_bytes()).hexdigest(),
-                'pages': [], 'assets': {},
+                'pages': [], 'assets': {}, 'web_assets': {},
                 'source_link_fallbacks': fallbacks}
     for entry in entries:
         body = entry['body']
@@ -257,6 +258,7 @@ def main():
         target = ROOT / entry['file']
         target.parent.mkdir(parents=True, exist_ok=True)
         text = add_review_links(text, target)
+        text = use_web_images(ROOT, text, manifest['web_assets'])
         target.write_text(text)
         archive = source / entry['source']
         manifest['pages'].append({k: entry[k] for k in ('source', 'file', 'title')} | counts |
