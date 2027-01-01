@@ -2,6 +2,12 @@
 
 Exercises by section · [10.1](#practice-10-1) · [10.2](#practice-10-2) · [10.3](#practice-10-3) · [10.4](#practice-10-4) · [10.5](#practice-10-5) · [10.6](#practice-10-6) · [10.7](#practice-10-7) · [10.8](#practice-10-8)
 
+```{admonition} Can a strong correlation establish causation?
+:class: dropdown qp-review qp-chapter
+
+No. A third variable can influence both quantities and produce a strong association.
+```
+
 Our interest in this chapter is in situations in which we can associate to each element of a population or sample two measurements *x* and *y*, particularly in the case that it is of interest to use the value of *x* to predict the value of *y*. For example, the population could be the air in automobile garages, *x* could be the electrical current produced by an electrochemical reaction taking place in a carbon monoxide meter, and *y* the concentration of carbon monoxide in the air. In this chapter we will learn statistical methods for analyzing the relationship between variables *x* and *y* in this context.
 
 A list of all the formulas that appear anywhere in this chapter is collected in the last section for ease of reference.

@@ -4,6 +4,12 @@
 
 Exercises by section · [7.1](#practice-7-1) · [7.2](#practice-7-2) · [7.3](#practice-7-3) · [7.4](#practice-7-4)
 
+```{admonition} What happens to interval width when confidence increases for the same data?
+:class: dropdown qp-review qp-chapter
+
+For a standard two-sided mean interval, the larger critical value widens the interval.
+```
+
 If we wish to estimate the mean *μ* of a population for which a census is impractical, say the average height of all 18-year-old men in the country, a reasonable strategy is to take a sample, compute its mean $\overset{-}{x}$, and estimate the unknown number *μ* by the known number $\overset{-}{x}.$ For example, if the average height of 100 randomly selected men aged 18 is 70.6 inches, then we would say that the average height of all 18-year-old men is (at least approximately) 70.6 inches.
 
 Estimating a population parameter by a single number like this is called **point estimation**; in the case at hand the statistic $\overset{-}{x}$ is a **point estimate** of the parameter *μ*. The terminology arises because a single number corresponds to a single point on the number line.

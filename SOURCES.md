@@ -1,5 +1,11 @@
 # Sources and Attribution
 
+## Study questions in this edition
+
+QuadriviumPress added the three Quick review questions on the starting page
+and the opening question and explanation in each chapter. These additions
+leave the source exercises and their numbering unchanged.
+
 ## Primary text
 
 This edition adapts [Beginning Statistics, version 1.0](https://2012books.lardbucket.org/books/beginning-statistics/), preserved by Andy Schmitz on December 29, 2012. The [offline archive](https://2012books.lardbucket.org/zips/beginning-statistics.zip) was retrieved November 3, 2026; SHA-256: `85db542c75ca7543532329829571d59a332068fd6922751c6cde51630431f7eb`.

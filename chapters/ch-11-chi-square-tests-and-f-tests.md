@@ -4,6 +4,12 @@
 
 Exercises by section · [11.1](#practice-11-1) · [11.2](#practice-11-2) · [11.3](#practice-11-3) · [11.4](#practice-11-4)
 
+```{admonition} How many degrees of freedom does a chi-square independence test have for a two-by-three table?
+:class: dropdown qp-review qp-chapter
+
+Multiply one fewer row by one fewer column to get two.
+```
+
 In previous chapters you saw how to test hypotheses concerning population means and population proportions. The idea of testing hypotheses can be extended to many other situations that involve different parameters and use different test statistics. Whereas the standardized test statistics that appeared in earlier chapters followed either a normal or Student *t*-distribution, in this chapter the tests will involve two other very common and useful distributions, the chi-square and the *F*-distributions. The chi-square distribution[^stats-1] arises in tests of hypotheses concerning the independence of two random variables and concerning whether a discrete random variable follows a specified distribution. The *F*-distribution[^stats-2] arises in tests of hypotheses concerning whether or not two population variances are equal and concerning whether or not three or more population means are equal.
 
 ## 11.1 Chi-Square Tests for Independence

@@ -1,0 +1,46 @@
+{
+  "ch-01-introduction.md": [
+    "Is the mean of a surveyed sample a statistic or a parameter?",
+    "A statistic describes the observed sample. The corresponding population mean is a parameter."
+  ],
+  "ch-02-descriptive-statistics.md": [
+    "What is the median of 2, 4, 7 and 19?",
+    "Average the two middle values, 4 and 7, to obtain 5.5."
+  ],
+  "ch-03-basic-concepts-of-probability.md": [
+    "Can two mutually exclusive events with positive probabilities be independent?",
+    "No. Observing one rules out the other, changing its probability to zero."
+  ],
+  "ch-04-discrete-random-variables.md": [
+    "Must an expected value be a possible outcome?",
+    "No. A fair six-sided die has mean 3.5 even though no face shows that value."
+  ],
+  "ch-05-continuous-random-variables.md": [
+    "What probability does a continuous density assign to one exact point?",
+    "Zero. An interval of zero width encloses no area under the density."
+  ],
+  "ch-06-sampling-distributions.md": [
+    "What varies across repeated samples of the same size?",
+    "The observations and sample mean can change. The population mean stays fixed."
+  ],
+  "ch-07-estimation.md": [
+    "What happens to interval width when confidence increases for the same data?",
+    "For a standard two-sided mean interval, the larger critical value widens the interval."
+  ],
+  "ch-08-testing-hypotheses.md": [
+    "Does failing to reject a null hypothesis establish that it is true?",
+    "No. The data may simply be too imprecise to distinguish the alternatives."
+  ],
+  "ch-09-two-sample-problems.md": [
+    "Should before and after measurements on the same people be paired?",
+    "Yes. Each person provides a natural pair, so analyze the within-person differences."
+  ],
+  "ch-10-correlation-and-regression.md": [
+    "Can a strong correlation establish causation?",
+    "No. A third variable can influence both quantities and produce a strong association."
+  ],
+  "ch-11-chi-square-tests-and-f-tests.md": [
+    "How many degrees of freedom does a chi-square independence test have for a two-by-three table?",
+    "Multiply one fewer row by one fewer column to get two."
+  ]
+}

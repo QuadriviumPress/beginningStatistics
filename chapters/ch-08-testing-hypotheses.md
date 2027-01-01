@@ -4,6 +4,12 @@
 
 Exercises by section · [8.1](#practice-8-1) · [8.2](#practice-8-2) · [8.3](#practice-8-3) · [8.4](#practice-8-4) · [8.5](#practice-8-5)
 
+```{admonition} Does failing to reject a null hypothesis establish that it is true?
+:class: dropdown qp-review qp-chapter
+
+No. The data may simply be too imprecise to distinguish the alternatives.
+```
+
 A manufacturer of emergency equipment asserts that a respirator that it makes delivers pure air for 75 minutes on average. A government regulatory agency is charged with testing such claims, in this case to verify that the average time is not less than 75 minutes. To do so it would select a random sample of respirators, compute the mean time that they deliver pure air, and compare that mean to the asserted time 75 minutes.
 
 In the sampling that we have studied so far the goal has been to estimate a population parameter. But the sampling done by the government agency has a somewhat different objective, not so much to *estimate* the population mean *μ* as to *test* an assertion---or a hypothesis[^stats-1]---about it, namely, whether it is as large as 75 or not. The agency is not necessarily interested in the actual value of *μ*, just whether it is as claimed. Their sampling is done to perform a test of hypotheses, the subject of this chapter.

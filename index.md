@@ -10,6 +10,34 @@ Begin with [Introduction](chapters/ch-01-introduction.md), then work through [De
 
 Use the [statistical reference tables](appendices/appendix.md) when a worked example or exercise calls for a binomial, normal, t, chi-square, or F-distribution table. Answer sections expand when selected; the source supplies selected answers and leaves some numbered answer slots empty.
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} Which changes more when the largest of five distinct values doubles from 50 to 100, the mean or the median?
+:class: dropdown qp-review
+
+The mean rises by 10 because the total rises by 50. The middle observation stays in place, so the median is unchanged.
+
+[Review descriptive statistics](chapters/ch-02-descriptive-statistics.md)
+```
+
+```{admonition} A fair coin lands heads four times. What is the chance of another head on an independent toss?
+:class: dropdown qp-review
+
+One half. Independence means that knowing the previous results leaves the probability of the next result unchanged.
+
+[Review probability](chapters/ch-03-basic-concepts-of-probability.md)
+```
+
+```{admonition} How does quadrupling the size of an independent random sample affect the standard error of its mean?
+:class: dropdown qp-review
+
+It halves the standard error. The denominator in the standard error formula is the square root of the sample size.
+
+[Review sampling distributions](chapters/ch-06-sampling-distributions.md)
+```
+
 ```{note} About this edition
 This MyST Markdown edition adapts the complete 2012 open textbook. Source-era examples, terminology, and teaching conventions are retained. Read the [preface](front/preface.md) for the original course design and [Sources and Attribution](SOURCES.md) for provenance, licensing, and conversion details.
 ```

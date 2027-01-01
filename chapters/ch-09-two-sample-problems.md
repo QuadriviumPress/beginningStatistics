@@ -4,6 +4,12 @@
 
 Exercises by section · [9.1](#practice-9-1) · [9.2](#practice-9-2) · [9.3](#practice-9-3) · [9.4](#practice-9-4) · [9.5](#practice-9-5)
 
+```{admonition} Should before and after measurements on the same people be paired?
+:class: dropdown qp-review qp-chapter
+
+Yes. Each person provides a natural pair, so analyze the within-person differences.
+```
+
 The previous two chapters treated the questions of estimating and making inferences about a parameter of a single population. In this chapter we consider a comparison of parameters that belong to two different populations. For example, we might wish to compare the average income of all adults in one region of the country with the average income of those in another region, or we might wish to compare the proportion of all men who are vegetarians with the proportion of all women who are vegetarians.
 
 We will study construction of confidence intervals and tests of hypotheses in four situations, depending on the parameter of interest, the sizes of the samples drawn from each of the populations, and the method of sampling. We also examine sample size considerations.

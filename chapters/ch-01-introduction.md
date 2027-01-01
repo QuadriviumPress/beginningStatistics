@@ -4,6 +4,12 @@
 
 Exercises by section · [1.1](#practice-1-1) · [1.3](#practice-1-3)
 
+```{admonition} Is the mean of a surveyed sample a statistic or a parameter?
+:class: dropdown qp-review qp-chapter
+
+A statistic describes the observed sample. The corresponding population mean is a parameter.
+```
+
 In this chapter we will introduce some basic terminology and lay the groundwork for the course. We will explain in general terms what statistics and probability are and the problems that these two areas of study are designed to solve.
 
 ## 1.1 Basic Definitions and Concepts

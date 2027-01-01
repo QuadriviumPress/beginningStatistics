@@ -8,6 +8,7 @@ from source_archive import preserve_pages
 from web_images import use_web_images
 from pathlib import Path
 from indexed_html import (
+    chapter_question,
     clean_math_text, convert_tables, discover_pages, label, pandoc, rewrite_links,
 )
 
@@ -52,6 +53,7 @@ def add_review_links(text, path):
     if not links:
         raise ValueError(f'No exercise sets in {path}')
     nav = 'Exercises by section · ' + ' · '.join(links)
+    nav += chapter_question(path)
     return re.sub(r'^# .+$', lambda m: m[0] + '\n\n' + nav, '\n'.join(lines) + '\n', count=1, flags=re.M)
 
 

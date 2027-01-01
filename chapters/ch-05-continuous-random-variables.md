@@ -4,6 +4,12 @@
 
 Exercises by section · [5.1](#practice-5-1) · [5.2](#practice-5-2) · [5.3](#practice-5-3) · [5.4](#practice-5-4)
 
+```{admonition} What probability does a continuous density assign to one exact point?
+:class: dropdown qp-review qp-chapter
+
+Zero. An interval of zero width encloses no area under the density.
+```
+
 As discussed in [Section 4.1 \"Random Variables\"](/chapters/ch-04-discrete-random-variables.md#src-fwk-shafer-ch04-s01) in [Chapter 4 \"Discrete Random Variables\"](/chapters/ch-04-discrete-random-variables.md#src-fwk-shafer-ch04), a random variable is called *continuous* if its set of possible values contains a whole interval of decimal numbers. In this chapter we investigate such random variables.
 
 ## 5.1 Continuous Random Variables
