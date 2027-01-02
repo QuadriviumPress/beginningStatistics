@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-02-descriptive-statistics.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-fwk-shafer-ch02)=
 
 # Chapter 2 Descriptive Statistics

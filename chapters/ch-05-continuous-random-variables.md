@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-05-continuous-random-variables.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-fwk-shafer-ch05)=
 
 # Chapter 5 Continuous Random Variables

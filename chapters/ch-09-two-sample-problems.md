@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-09-two-sample-problems.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-fwk-shafer-ch09)=
 
 # Chapter 9 Two-Sample Problems

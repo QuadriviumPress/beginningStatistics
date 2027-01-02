@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-06-sampling-distributions.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-fwk-shafer-ch06)=
 
 # Chapter 6 Sampling Distributions

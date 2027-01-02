@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-11-chi-square-tests-and-f-tests.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-fwk-shafer-ch11)=
 
 # Chapter 11 Chi-Square Tests and *F*-Tests

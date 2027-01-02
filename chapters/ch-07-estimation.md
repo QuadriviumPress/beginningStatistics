@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-07-estimation.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-fwk-shafer-ch07)=
 
 # Chapter 7 Estimation

@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-01-introduction.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-fwk-shafer-ch01)=
 
 # Chapter 1 Introduction

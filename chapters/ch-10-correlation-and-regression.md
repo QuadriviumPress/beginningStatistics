@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-10-correlation-and-regression.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 # Chapter 10 Correlation and Regression
 
 Practice by topic · [10.1 Linear Relationships Between Variables](#practice-10-1) · [10.2 The Linear Correlation Coefficient](#practice-10-2) · [10.3 Modeling Linear Relationships with Randomness Present](#practice-10-3) · [10.4 The Least Squares Regression Line](#practice-10-4) · [10.5 Statistical Inferences About *β*<sub>1</sub>](#practice-10-5) · [10.6 The Coefficient of Determination](#practice-10-6) · [10.7 Estimation and Prediction](#practice-10-7) · [10.8 A Complete Example](#practice-10-8) · [Before you move on](#check-10)

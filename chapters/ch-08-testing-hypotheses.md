@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-08-testing-hypotheses.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-fwk-shafer-ch08)=
 
 # Chapter 8 Testing Hypotheses

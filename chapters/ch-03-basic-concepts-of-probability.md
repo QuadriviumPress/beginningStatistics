@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-03-basic-concepts-of-probability.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-fwk-shafer-ch03)=
 
 # Chapter 3 Basic Concepts of Probability

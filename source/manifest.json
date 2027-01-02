@@ -67,7 +67,7 @@
       "answers": 20,
       "list_items": 96,
       "source_sha256": "ffb14d17ad6be6b52d8a301a4cbb22e82a8d05a7e3eea45b5d96c46c8dbafdf9",
-      "markdown_sha256": "9a1a9a40c37679a4bb5e3f3e62321a6caabbb91aafa9b76f9809f2a789fd1f9b"
+      "markdown_sha256": "0b604d7692ba45a40f042b75fe398a33fb6f851c3ae6f83b2dd1f985a65bd13d"
     },
     {
       "source": "s06-descriptive-statistics.html",
@@ -80,7 +80,7 @@
       "answers": 138,
       "list_items": 594,
       "source_sha256": "93dd877dadce2a0c8f0bc9908fd2dcc6a91aaccb50774d2466171620a6dfe65b",
-      "markdown_sha256": "4a767d6fa7065984d724dba5d9f305fa545c9dc7f6351c47147b2acabcfac32f"
+      "markdown_sha256": "1cac8c4d0d336236a50736c051400ae444367123501dd1a6ee9b9d539a661e6f"
     },
     {
       "source": "s07-basic-concepts-of-probability.html",
@@ -93,7 +93,7 @@
       "answers": 77,
       "list_items": 565,
       "source_sha256": "88404f56afaaeb39fda28d20743ef4e5183b5ff2f7f3da23902124f6314e4a0d",
-      "markdown_sha256": "c44416615a56c3f0852508a0b940c8179e17e22daeec526a253dd528d43ccd92"
+      "markdown_sha256": "fed56e3ad6a0dadff64f320bb5c726d27a16c21e698808309098d9ceb50496f9"
     },
     {
       "source": "s08-discrete-random-variables.html",
@@ -106,7 +106,7 @@
       "answers": 65,
       "list_items": 483,
       "source_sha256": "fbe0fd0c3c0a4b19ceeeedd281cee1470f6518fdded13ffcf1563ec38d958328",
-      "markdown_sha256": "ca6d4b70924220da8fc6e5ebec2826237de0dad746a9b48b928cd2c9582907db"
+      "markdown_sha256": "2dbab5ef2e78fdc967f08526a05de8dfde2dd29691a0d9de0482204e34135a00"
     },
     {
       "source": "s09-continuous-random-variables.html",
@@ -119,7 +119,7 @@
       "answers": 76,
       "list_items": 393,
       "source_sha256": "5cd26e897b0fe59dda7f5259c69526988ee7772acd071884f4a49349e045f3b7",
-      "markdown_sha256": "7a17e933744c205c6ef73a91651dfbe492fed1e7e3f3b02370a0b17b79d47985"
+      "markdown_sha256": "eece187f0faedea6cbfbbc1e4bbaf44ab62426b4e0fd17384602c8e5a21ff053"
     },
     {
       "source": "s10-sampling-distributions.html",
@@ -132,7 +132,7 @@
       "answers": 57,
       "list_items": 260,
       "source_sha256": "ec48edc114592ffc88297eac714d836d52ff8789a4f325f3807b6b6da25b3025",
-      "markdown_sha256": "0ccca227e5f513662b5bff442874eb081af91d35bdecea3cd2d7cc7f1ede53e8"
+      "markdown_sha256": "b317e7d643b94613c20bde9f0fa828e4d2dd6aa26048e35a118285b82202a332"
     },
     {
       "source": "s11-estimation.html",
@@ -145,7 +145,7 @@
       "answers": 96,
       "list_items": 402,
       "source_sha256": "9f4ab58cd333b1bda83c8c10ca55ca7be71fe392cc2ce88bdb20030a741f623a",
-      "markdown_sha256": "0ee3e3f8b7c1ed50fa5189dc30894099012dc651e0568612851f3e65df0dc1f9"
+      "markdown_sha256": "d58c81113b9e76beffc0cc62ea31b0a0a5bf29021d449754e4b52be41eecaac9"
     },
     {
       "source": "s12-testing-hypotheses.html",
@@ -158,7 +158,7 @@
       "answers": 88,
       "list_items": 493,
       "source_sha256": "e3d7b85d0edeb5ba6275d4007a0ac3532aef4a7f80b85f4347eae85895d1d146",
-      "markdown_sha256": "87eae97e11f36b5967579a166fd75d574144b06219f3a4b02e813bfc7f64a2a4"
+      "markdown_sha256": "dbf85934290ffd8a067384020959f645ab6b887b42c0798ac4b5a47b1dd38092"
     },
     {
       "source": "s13-two-sample-problems.html",
@@ -171,7 +171,7 @@
       "answers": 90,
       "list_items": 566,
       "source_sha256": "ff8e171e32b1ce652a31e6fd231a75fb62daa0aba16fa4c03d8d0d6e590fa47c",
-      "markdown_sha256": "fa4553462f4c943b48b7408c6c8fc2814a60c224d08412a5d2b6a89fb5ce7060"
+      "markdown_sha256": "2cf85cea9a97b8b9808ac75ef3d6ab6424a14544a8089283cf6fb31508fd8a7b"
     },
     {
       "source": "s14-correlation-and-regression.html",
@@ -184,7 +184,7 @@
       "answers": 161,
       "list_items": 697,
       "source_sha256": "fa4ee3df1f97cc24b2682a79e0a10dbbe1e58ea01e655e71f37d7ca41b5a461e",
-      "markdown_sha256": "0db849160aee8ccadc112ae4c69ed2a135d6a6c76c302ca908e370331af388fe"
+      "markdown_sha256": "b2d1a37382651394ec1721331a9fa0ea0088c6594a16b77fc1a55ba22388f468"
     },
     {
       "source": "s15-chi-square-tests-and-f-tests.html",
@@ -197,7 +197,7 @@
       "answers": 57,
       "list_items": 347,
       "source_sha256": "8b5487a2dcc4aefed045cbd2ce36834b4d19c10e5d409095e3dc1d698c337cc4",
-      "markdown_sha256": "572874b6fa203e89aa418c77e62b289df7d5fc8c911c193a1134e73ea61b8dc0"
+      "markdown_sha256": "9e15c94ec9534d148afcf372c47c04a817b9fbf0750354883ae01d86f2cb9327"
     },
     {
       "source": "s16-appendix.html",

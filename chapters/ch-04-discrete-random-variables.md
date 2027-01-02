@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-04-discrete-random-variables.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-fwk-shafer-ch04)=
 
 # Chapter 4 Discrete Random Variables
