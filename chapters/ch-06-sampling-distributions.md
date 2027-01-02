@@ -2,7 +2,7 @@
 
 # Chapter 6 Sampling Distributions
 
-Exercises by section · [6.1](#practice-6-1) · [6.2](#practice-6-2) · [6.3](#practice-6-3)
+Practice by topic · [6.1 The Mean and Standard Deviation of the Sample Mean](#practice-6-1) · [6.2 The Sampling Distribution of the Sample Mean](#practice-6-2) · [6.3 The Sample Proportion](#practice-6-3) · [Before you move on](#check-06)
 
 ```{admonition} What varies across repeated samples of the same size?
 :class: dropdown qp-review qp-chapter
@@ -897,3 +897,10 @@ Solution
 [^stats-4]: The number about which proportions computed from samples of the same size center.
 
 [^stats-5]: A measure of the variability of proportions computed from samples of the same size.
+
+(check-06)=
+## Before you move on
+
+Sketch how the distribution of sample means changes as sample size increases.
+
+Next · [Chapter 7 Estimation](ch-07-estimation.md)

@@ -2,7 +2,7 @@
 
 # Chapter 2 Descriptive Statistics
 
-Exercises by section · [2.1](#practice-2-1) · [2.2](#practice-2-2) · [2.3](#practice-2-3) · [2.4](#practice-2-4) · [2.5](#practice-2-5)
+Practice by topic · [2.1 Three Popular Data Displays](#practice-2-1) · [2.2 Measures of Central Location](#practice-2-2) · [2.3 Measures of Variability](#practice-2-3) · [2.4 Relative Position of Data](#practice-2-4) · [2.5 The Empirical Rule and Chebyshev's Theorem](#practice-2-5) · [Before you move on](#check-02)
 
 ```{admonition} What is the median of 2, 4, 7 and 19?
 :class: dropdown qp-review qp-chapter
@@ -2610,3 +2610,10 @@ Solution:
 [^stats-17]: Of a data set, the difference between the first and third quartiles.
 
 [^stats-18]: Of a measurement *x*, the distance of *x* from the mean in units of standard deviation.
+
+(check-02)=
+## Before you move on
+
+Construct two data sets with the same mean but different spreads.
+
+Next · [Chapter 3 Basic Concepts of Probability](ch-03-basic-concepts-of-probability.md)

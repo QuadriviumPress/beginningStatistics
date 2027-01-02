@@ -2,7 +2,7 @@
 
 # Chapter 3 Basic Concepts of Probability
 
-Exercises by section · [3.1](#practice-3-1) · [3.2](#practice-3-2) · [3.3](#practice-3-3)
+Practice by topic · [3.1 Sample Spaces, Events, and Their Probabilities](#practice-3-1) · [3.2 Complements, Intersections, and Unions](#practice-3-2) · [3.3 Conditional Probability and Independent Events](#practice-3-3) · [Before you move on](#check-03)
 
 ```{admonition} Can two mutually exclusive events with positive probabilities be independent?
 :class: dropdown qp-review qp-chapter
@@ -1514,6 +1514,7 @@ Let *H* denote the event "the person selected suffers hypertension." Let *O* den
 
 3.  $P\left( H \middle| O \right) = 0.8182$ is over six times as large as $P\left( H \middle| O^{c} \right) = 0.1236$, which indicates a much higher rate of hypertension among people who are overweight than among people who are not overweight. It might be interesting to note that a direct comparison of $P\left( {H \cap O} \right) = 0.09$ and $P\left( {H \cap O^{c}} \right) = 0.11$ does not answer the same question.
 
+(quick-review-2)=
 ### Independent Events
 
 Although typically we expect the conditional probability $P\left( A \middle| B \right)$ to be different from the probability $P(A)$ of *A*, it does not have to be different from $P(A).$ When $P\left( A \middle| B \right) = P(A)$, the occurrence of *B* has no effect on the likelihood of *A*. Whether or not the event *A* has occurred is *independent* of the event *B*.
@@ -2193,3 +2194,10 @@ As this example shows, finding the probability for each branch is fairly straigh
 [^stats-9]: The probability of the event *A* taking into account the fact that event *B* is known to have occurred.
 
 [^stats-10]: Events whose probability of occurring together is the product of their individual probabilities.
+
+(check-03)=
+## Before you move on
+
+Give an example of two events that overlap but are dependent.
+
+Next · [Chapter 4 Discrete Random Variables](ch-04-discrete-random-variables.md)

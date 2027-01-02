@@ -4,6 +4,10 @@ Statistics begins with questions about the world: What is typical? How much do o
 
 This book develops the tools to answer those questions, from organizing a small data set to estimating population characteristics, testing hypotheses, and fitting a regression line. Worked examples introduce each method, followed by practice exercises and the source edition’s selected answers.
 
+## Who this book is for
+
+This is a first course in statistics for readers who can work with fractions, percentages, and simple equations. You will use samples to estimate population characteristics and test claims about them.
+
 ## Start reading
 
 Begin with [Introduction](chapters/ch-01-introduction.md), then work through [Descriptive Statistics](chapters/ch-02-descriptive-statistics.md) and [Basic Concepts of Probability](chapters/ch-03-basic-concepts-of-probability.md). The remaining chapters develop random variables, sampling, estimation, hypothesis testing, two-sample methods, regression, and chi-square and F-tests.
@@ -19,7 +23,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 The mean rises by 10 because the total rises by 50. The middle observation stays in place, so the median is unchanged.
 
-[Review descriptive statistics](chapters/ch-02-descriptive-statistics.md)
+[Review the mean and median](chapters/ch-02-descriptive-statistics.md#src-fwk-shafer-ch02-s02)
 ```
 
 ```{admonition} A fair coin lands heads four times. What is the chance of another head on an independent toss?
@@ -27,7 +31,7 @@ The mean rises by 10 because the total rises by 50. The middle observation stays
 
 One half. Independence means that knowing the previous results leaves the probability of the next result unchanged.
 
-[Review probability](chapters/ch-03-basic-concepts-of-probability.md)
+[Review independent events](chapters/ch-03-basic-concepts-of-probability.md#quick-review-2)
 ```
 
 ```{admonition} How does quadrupling the size of an independent random sample affect the standard error of its mean?
@@ -35,7 +39,7 @@ One half. Independence means that knowing the previous results leaves the probab
 
 It halves the standard error. The denominator in the standard error formula is the square root of the sample size.
 
-[Review sampling distributions](chapters/ch-06-sampling-distributions.md)
+[Review the standard error of a sample mean](chapters/ch-06-sampling-distributions.md#src-fwk-shafer-ch06-s01)
 ```
 
 ```{note} About this edition

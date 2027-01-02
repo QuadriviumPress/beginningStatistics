@@ -2,7 +2,7 @@
 
 # Chapter 9 Two-Sample Problems
 
-Exercises by section · [9.1](#practice-9-1) · [9.2](#practice-9-2) · [9.3](#practice-9-3) · [9.4](#practice-9-4) · [9.5](#practice-9-5)
+Practice by topic · [9.1 Comparison of Two Population Means: Large, Independent Samples](#practice-9-1) · [9.2 Comparison of Two Population Means: Small, Independent Samples](#practice-9-2) · [9.3 Comparison of Two Population Means: Paired Samples](#practice-9-3) · [9.4 Comparison of Two Population Proportions](#practice-9-4) · [9.5 Sample Size Considerations](#practice-9-5) · [Before you move on](#check-09)
 
 ```{admonition} Should before and after measurements on the same people be paired?
 :class: dropdown qp-review qp-chapter
@@ -2692,3 +2692,10 @@ Confidence level 98% means that $\alpha = 1 - 0.98 = 0.02$ so $\left. \alpha/ 2 
 12. &nbsp;
 
 `````````````
+
+(check-09)=
+## Before you move on
+
+When would you pair the observations from two samples?
+
+Next · [Chapter 10 Correlation and Regression](ch-10-correlation-and-regression.md)

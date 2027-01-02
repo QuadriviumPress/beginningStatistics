@@ -2,7 +2,7 @@
 
 # Chapter 4 Discrete Random Variables
 
-Exercises by section · [4.1](#practice-4-1) · [4.2](#practice-4-2) · [4.3](#practice-4-3)
+Practice by topic · [4.1 Random Variables](#practice-4-1) · [4.2 Probability Distributions for Discrete Random Variables](#practice-4-2) · [4.3 The Binomial Distribution](#practice-4-3) · [Before you move on](#check-04)
 
 ```{admonition} Must an expected value be a possible outcome?
 :class: dropdown qp-review qp-chapter
@@ -1349,3 +1349,10 @@ Let *X* denote the number of service calls today on which the part is required. 
 [^stats-7]: The number $\sqrt{\Sigma{\left( x - \mathit{\mu} \right)^{2}P(x)}}$ (also computed using $\sqrt{\left\lbrack {\Sigma{x^{2}P(x)}}\, \right\rbrack - \mathit{\mu}^{2}}$), measuring its variability under repeated trials.
 
 [^stats-8]: A random variable that counts successes in a fixed number of independent, identical trials of a success/failure experiment.
+
+(check-04)=
+## Before you move on
+
+How would you check whether a table is a valid probability distribution?
+
+Next · [Chapter 5 Continuous Random Variables](ch-05-continuous-random-variables.md)

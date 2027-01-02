@@ -2,7 +2,7 @@
 
 # Chapter 8 Testing Hypotheses
 
-Exercises by section · [8.1](#practice-8-1) · [8.2](#practice-8-2) · [8.3](#practice-8-3) · [8.4](#practice-8-4) · [8.5](#practice-8-5)
+Practice by topic · [8.1 The Elements of Hypothesis Testing](#practice-8-1) · [8.2 Large Sample Tests for a Population Mean](#practice-8-2) · [8.3 The Observed Significance of a Test](#practice-8-3) · [8.4 Small Sample Tests for a Population Mean](#practice-8-4) · [8.5 Large Sample Tests for a Population Proportion](#practice-8-5) · [Before you move on](#check-08)
 
 ```{admonition} Does failing to reject a null hypothesis establish that it is true?
 :class: dropdown qp-review qp-chapter
@@ -1670,3 +1670,10 @@ Figure 8.18 *P*-Value for [Note 8.50 \"Example 15\"](/chapters/ch-08-testing-hyp
 [^stats-10]: The standardized statistic used in performing the test.
 
 [^stats-11]: The probability, if *H*<sub>0</sub> is true, of obtaining a result as contrary to *H*<sub>0</sub> and in favor of *H<sub>a</sub>* as the result observed in the sample data.
+
+(check-08)=
+## Before you move on
+
+Describe a Type I error in the context of a claim you could test.
+
+Next · [Chapter 9 Two-Sample Problems](ch-09-two-sample-problems.md)

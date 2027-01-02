@@ -1,0 +1,48 @@
+{
+  "ch-01-introduction.md": {
+    "prompt": "Give an example of a population, a sample, and a statistic computed from that sample.",
+    "next": "[Chapter 2 Descriptive Statistics](ch-02-descriptive-statistics.md)"
+  },
+  "ch-02-descriptive-statistics.md": {
+    "prompt": "Construct two data sets with the same mean but different spreads.",
+    "next": "[Chapter 3 Basic Concepts of Probability](ch-03-basic-concepts-of-probability.md)"
+  },
+  "ch-03-basic-concepts-of-probability.md": {
+    "prompt": "Give an example of two events that overlap but are dependent.",
+    "next": "[Chapter 4 Discrete Random Variables](ch-04-discrete-random-variables.md)",
+    "anchors": {
+      "### Independent Events": "quick-review-2"
+    }
+  },
+  "ch-04-discrete-random-variables.md": {
+    "prompt": "How would you check whether a table is a valid probability distribution?",
+    "next": "[Chapter 5 Continuous Random Variables](ch-05-continuous-random-variables.md)"
+  },
+  "ch-05-continuous-random-variables.md": {
+    "prompt": "What does the area under a density curve between two values represent?",
+    "next": "[Chapter 6 Sampling Distributions](ch-06-sampling-distributions.md)"
+  },
+  "ch-06-sampling-distributions.md": {
+    "prompt": "Sketch how the distribution of sample means changes as sample size increases.",
+    "next": "[Chapter 7 Estimation](ch-07-estimation.md)"
+  },
+  "ch-07-estimation.md": {
+    "prompt": "What happens to the width of a confidence interval if you raise the confidence level and keep the data fixed?",
+    "next": "[Chapter 8 Testing Hypotheses](ch-08-testing-hypotheses.md)"
+  },
+  "ch-08-testing-hypotheses.md": {
+    "prompt": "Describe a Type I error in the context of a claim you could test.",
+    "next": "[Chapter 9 Two-Sample Problems](ch-09-two-sample-problems.md)"
+  },
+  "ch-09-two-sample-problems.md": {
+    "prompt": "When would you pair the observations from two samples?",
+    "next": "[Chapter 10 Correlation and Regression](ch-10-correlation-and-regression.md)"
+  },
+  "ch-10-correlation-and-regression.md": {
+    "prompt": "What does a residual tell you about a prediction for one observation?",
+    "next": "[Chapter 11 Chi-Square Tests and *F*-Tests](ch-11-chi-square-tests-and-f-tests.md)"
+  },
+  "ch-11-chi-square-tests-and-f-tests.md": {
+    "prompt": "How would you compute an expected cell count under independence?"
+  }
+}

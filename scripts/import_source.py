@@ -43,18 +43,31 @@ def add_review_links(text, path):
         match = re.match(r'^## (\d+\.\d+) ', line)
         if match:
             section = match[1]
+            topic = line.removeprefix('## ')
         if line == '### Exercises':
             if not section:
                 raise ValueError(f'Unmatched exercise set in {path}')
             target = 'practice-' + section.replace('.', '-')
-            links.append(f'[{section}](#{target})')
+            links.append(f'[{topic}](#{target})')
             lines[i] = f'({target})=\n{line}'
             section = None
     if not links:
         raise ValueError(f'No exercise sets in {path}')
-    nav = 'Exercises by section · ' + ' · '.join(links)
-    nav += chapter_question(path)
-    return re.sub(r'^# .+$', lambda m: m[0] + '\n\n' + nav, '\n'.join(lines) + '\n', count=1, flags=re.M)
+    nav = 'Practice by topic · ' + ' · '.join(links)
+    text = '\n'.join(lines)
+    # Keep edition-specific activities separate from the archived source.
+    guides = json.loads(Path(__file__).with_name('chapter-closings.json').read_text(encoding='utf-8'))
+    guide = guides[path.name]
+    target = 'check-' + path.name.split('-')[1]
+    nav += f' · [Before you move on](#{target})' + chapter_question(path)
+    for heading, anchor in guide.get('anchors', {}).items():
+        if text.count(f'\n{heading}\n') != 1:
+            raise ValueError(f'Check the review destination {heading} in {path}')
+        text = text.replace(f'\n{heading}\n', f'\n({anchor})=\n{heading}\n')
+    text = text.rstrip() + f"\n\n({target})=\n## Before you move on\n\n{guide['prompt']}\n"
+    if 'next' in guide:
+        text += f"\nNext · {guide['next']}\n"
+    return re.sub(r'^# .+$', lambda m: f'{m[0]}\n\n{nav}', text, count=1, flags=re.M)
 
 
 def main():

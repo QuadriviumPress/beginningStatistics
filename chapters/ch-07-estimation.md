@@ -2,7 +2,7 @@
 
 # Chapter 7 Estimation
 
-Exercises by section · [7.1](#practice-7-1) · [7.2](#practice-7-2) · [7.3](#practice-7-3) · [7.4](#practice-7-4)
+Practice by topic · [7.1 Large Sample Estimation of a Population Mean](#practice-7-1) · [7.2 Small Sample Estimation of a Population Mean](#practice-7-2) · [7.3 Large Sample Estimation of a Population Proportion](#practice-7-3) · [7.4 Sample Size Considerations](#practice-7-4) · [Before you move on](#check-07)
 
 ```{admonition} What happens to interval width when confidence increases for the same data?
 :class: dropdown qp-review qp-chapter
@@ -1205,3 +1205,10 @@ which we round up to 752.
 [^stats-5]: A number that specifies a particular *t*-distribution and that is computed based on the sample size.
 
 [^stats-6]: The estimate obtained using $\hat{p} = 0.5$, which gives the largest estimate of *n*.
+
+(check-07)=
+## Before you move on
+
+What happens to the width of a confidence interval if you raise the confidence level and keep the data fixed?
+
+Next · [Chapter 8 Testing Hypotheses](ch-08-testing-hypotheses.md)

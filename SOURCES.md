@@ -57,3 +57,7 @@ The preserved archive contains no companion spreadsheets for the exercises label
 The build configuration, PWA shell, and tooling originate in the QuadriviumPress MyST template. The MIT notice is retained in [LICENSE-CODE](LICENSE-CODE). The book-specific histogram-and-curve SVG branding is original QuadriviumPress artwork under CC BY-NC-SA 3.0.
 
 The web edition adds internal navigation links to existing section exercises. The importer preserves these links without changing the questions or answers.
+
+## Study aids
+
+QuadriviumPress added the audience guide, review links, and closing prompts. The importer reads the prompts, onward links, and additional section anchors from `scripts/chapter-closings.json`. Edit that file alongside the chapter Markdown when updating these study aids.

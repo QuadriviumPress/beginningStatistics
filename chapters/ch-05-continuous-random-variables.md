@@ -2,7 +2,7 @@
 
 # Chapter 5 Continuous Random Variables
 
-Exercises by section · [5.1](#practice-5-1) · [5.2](#practice-5-2) · [5.3](#practice-5-3) · [5.4](#practice-5-4)
+Practice by topic · [5.1 Continuous Random Variables](#practice-5-1) · [5.2 The Standard Normal Distribution](#practice-5-2) · [5.3 Probability Computations for General Normal Random Variables](#practice-5-3) · [5.4 Areas of Tails of Distributions](#practice-5-4) · [Before you move on](#check-05)
 
 ```{admonition} What probability does a continuous density assign to one exact point?
 :class: dropdown qp-review qp-chapter
@@ -1232,3 +1232,10 @@ A boy has an average finishing time if he runs the course with a time between 26
 [^stats-4]: The normal random variable with mean 0 and standard deviation 1.
 
 [^stats-5]: The region under a density curve whose area is either $P\left( {X < {x*}} \right)$ or $P\left( {X > {x*}} \right)$ for some number $x*$.
+
+(check-05)=
+## Before you move on
+
+What does the area under a density curve between two values represent?
+
+Next · [Chapter 6 Sampling Distributions](ch-06-sampling-distributions.md)

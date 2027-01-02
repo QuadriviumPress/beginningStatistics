@@ -1,6 +1,6 @@
 # Chapter 10 Correlation and Regression
 
-Exercises by section · [10.1](#practice-10-1) · [10.2](#practice-10-2) · [10.3](#practice-10-3) · [10.4](#practice-10-4) · [10.5](#practice-10-5) · [10.6](#practice-10-6) · [10.7](#practice-10-7) · [10.8](#practice-10-8)
+Practice by topic · [10.1 Linear Relationships Between Variables](#practice-10-1) · [10.2 The Linear Correlation Coefficient](#practice-10-2) · [10.3 Modeling Linear Relationships with Randomness Present](#practice-10-3) · [10.4 The Least Squares Regression Line](#practice-10-4) · [10.5 Statistical Inferences About *β*<sub>1</sub>](#practice-10-5) · [10.6 The Coefficient of Determination](#practice-10-6) · [10.7 Estimation and Prediction](#practice-10-7) · [10.8 A Complete Example](#practice-10-8) · [Before you move on](#check-10)
 
 ```{admonition} Can a strong correlation establish causation?
 :class: dropdown qp-review qp-chapter
@@ -2944,3 +2944,10 @@ $${\hat{y}}_{p} \pm t_{\alpha / 2}\, s_{\mathit{\varepsilon}}\,\sqrt{1 + \frac{1
 [^stats-7]: The statistic $s_{\mathit{\varepsilon}}$.
 
 [^stats-8]: A number that measures the proportion of the variability in *y* that is explained by *x*.
+
+(check-10)=
+## Before you move on
+
+What does a residual tell you about a prediction for one observation?
+
+Next · [Chapter 11 Chi-Square Tests and *F*-Tests](ch-11-chi-square-tests-and-f-tests.md)

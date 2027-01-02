@@ -2,7 +2,7 @@
 
 # Chapter 1 Introduction
 
-Exercises by section · [1.1](#practice-1-1) · [1.3](#practice-1-3)
+Practice by topic · [1.1 Basic Definitions and Concepts](#practice-1-1) · [1.3 Presentation of Data](#practice-1-3) · [Before you move on](#check-01)
 
 ```{admonition} Is the mean of a surveyed sample a statistic or a parameter?
 :class: dropdown qp-review qp-chapter
@@ -355,3 +355,10 @@ The data frequency table is especially convenient when data sets are large and t
 [^stats-13]: A table listing each distinct value *x* and its frequency *f*.
 
 [^stats-14]: How often a value *x* appears in a data set.
+
+(check-01)=
+## Before you move on
+
+Give an example of a population, a sample, and a statistic computed from that sample.
+
+Next · [Chapter 2 Descriptive Statistics](ch-02-descriptive-statistics.md)

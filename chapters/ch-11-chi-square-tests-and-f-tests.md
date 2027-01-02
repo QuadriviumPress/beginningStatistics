@@ -2,7 +2,7 @@
 
 # Chapter 11 Chi-Square Tests and *F*-Tests
 
-Exercises by section · [11.1](#practice-11-1) · [11.2](#practice-11-2) · [11.3](#practice-11-3) · [11.4](#practice-11-4)
+Practice by topic · [11.1 Chi-Square Tests for Independence](#practice-11-1) · [11.2 Chi-Square One-Sample Goodness-of-Fit Tests](#practice-11-2) · [11.3 *F*-tests for Equality of Two Variances](#practice-11-3) · [11.4 *F*-Tests in One-Way ANOVA](#practice-11-4) · [Before you move on](#check-11)
 
 ```{admonition} How many degrees of freedom does a chi-square independence test have for a two-by-three table?
 :class: dropdown qp-review qp-chapter
@@ -3359,3 +3359,8 @@ It is important to note that, if the null hypothesis of equal population means i
 [^stats-11]: Analysis of variance.
 
 [^stats-12]: a test based on an *F* statistic to check whether several population means are equal.
+
+(check-11)=
+## Before you move on
+
+How would you compute an expected cell count under independence?
