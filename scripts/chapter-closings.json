@@ -5,13 +5,21 @@
   },
   "ch-02-descriptive-statistics.md": {
     "prompt": "Construct two data sets with the same mean but different spreads.",
-    "next": "[Chapter 3 Basic Concepts of Probability](ch-03-basic-concepts-of-probability.md)"
+    "next": "[Chapter 3 Basic Concepts of Probability](ch-03-basic-concepts-of-probability.md)",
+    "example": {
+      "title": "An unusually large reading",
+      "markdown": "(worked-02)=\n## An unusually large reading\n\n**Quick reference** — The mean uses every value. The median uses the middle rank or the average of the two middle ranks.\n\n```{admonition} Worked example\n**Problem** — A counter records 9, 10, 11, 12 and 58 events in equal intervals. How do the centers compare?\n\n**Strategy** — Order the data before identifying the middle observation.\n\n**Solution** — The total is 100, so the mean is 20. The third reading gives a median of 11.\n\n**Check** — Replace 58 with 13. The mean falls to 11 and the median stays at 11.\n```\n\n```{warning} Common mistake\nAn extreme value can reveal a real change. Check the measurement record before excluding it.\n```\n\n**Explore further** — See [counting statistics in the laboratory](https://quadriviumpress.com/modernPhysicsLab/exp-13-counting-statistics-and-half-life/) in *Modern Physics Laboratory*."
+    }
   },
   "ch-03-basic-concepts-of-probability.md": {
     "prompt": "Give an example of two events that overlap but are dependent.",
     "next": "[Chapter 4 Discrete Random Variables](ch-04-discrete-random-variables.md)",
     "anchors": {
       "### Independent Events": "quick-review-2"
+    },
+    "example": {
+      "title": "Two independent trials",
+      "markdown": "(worked-03)=\n## Two independent trials\n\n**Quick reference** — For independent events, $P(A\\cap B)=P(A)P(B)$.\n\n```{admonition} Worked example\n**Problem** — Two independent trials each succeed with probability 0.6. What is the chance of at least one success?\n\n**Strategy** — Count the one outcome with no successes and take its complement.\n\n**Solution** — Both trials fail with probability $0.4^2=0.16$, leaving $1-0.16=0.84$.\n\n**Check** — The result exceeds the single-trial probability and stays below one.\n```\n\n```{warning} Common mistake\nAdding 0.6 twice counts two successes twice. The events overlap.\n```\n\n**Explore further** — See [probabilities for repeated qubit preparations](https://quadriviumpress.com/quantumComputingForTheQuantumCurious/ch-02-what-is-a-qubit/) in *Quantum Computing for the Quantum Curious*."
     }
   },
   "ch-04-discrete-random-variables.md": {
@@ -24,7 +32,11 @@
   },
   "ch-06-sampling-distributions.md": {
     "prompt": "Sketch how the distribution of sample means changes as sample size increases.",
-    "next": "[Chapter 7 Estimation](ch-07-estimation.md)"
+    "next": "[Chapter 7 Estimation](ch-07-estimation.md)",
+    "example": {
+      "title": "Precision of an average",
+      "markdown": "(worked-06)=\n## Precision of an average\n\n**Quick reference** — For independent measurements with common standard deviation $\\sigma$, the standard error of their mean is $\\sigma/\\sqrt{n}$.\n\n```{admonition} Worked example\n**Problem** — Individual timings have a standard deviation of 12 ns. What is the standard error for 36 timings?\n\n**Strategy** — Use the square root of the number of independent readings.\n\n**Solution** — Divide 12 ns by 6 to obtain 2 ns.\n\n**Check** — With only nine readings the error would be 4 ns. Four times the data halve the error.\n```\n\n```{warning} Common mistake\nA fixed clock offset survives averaging. The standard error describes random scatter.\n```\n\n**Explore further** — See [timing a light pulse](https://quadriviumpress.com/modernPhysicsLab/exp-02-speed-of-light/) in *Modern Physics Laboratory*."
+    }
   },
   "ch-07-estimation.md": {
     "prompt": "What happens to the width of a confidence interval if you raise the confidence level and keep the data fixed?",

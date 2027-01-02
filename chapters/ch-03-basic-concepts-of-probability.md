@@ -2,7 +2,7 @@
 
 # Chapter 3 Basic Concepts of Probability
 
-Practice by topic · [3.1 Sample Spaces, Events, and Their Probabilities](#practice-3-1) · [3.2 Complements, Intersections, and Unions](#practice-3-2) · [3.3 Conditional Probability and Independent Events](#practice-3-3) · [Before you move on](#check-03)
+Practice by topic · [3.1 Sample Spaces, Events, and Their Probabilities](#practice-3-1) · [3.2 Complements, Intersections, and Unions](#practice-3-2) · [3.3 Conditional Probability and Independent Events](#practice-3-3) · [Two independent trials](#worked-03) · [Before you move on](#check-03)
 
 ```{admonition} Can two mutually exclusive events with positive probabilities be independent?
 :class: dropdown qp-review qp-chapter
@@ -2194,6 +2194,27 @@ As this example shows, finding the probability for each branch is fairly straigh
 [^stats-9]: The probability of the event *A* taking into account the fact that event *B* is known to have occurred.
 
 [^stats-10]: Events whose probability of occurring together is the product of their individual probabilities.
+
+(worked-03)=
+## Two independent trials
+
+**Quick reference** — For independent events, $P(A\cap B)=P(A)P(B)$.
+
+```{admonition} Worked example
+**Problem** — Two independent trials each succeed with probability 0.6. What is the chance of at least one success?
+
+**Strategy** — Count the one outcome with no successes and take its complement.
+
+**Solution** — Both trials fail with probability $0.4^2=0.16$, leaving $1-0.16=0.84$.
+
+**Check** — The result exceeds the single-trial probability and stays below one.
+```
+
+```{warning} Common mistake
+Adding 0.6 twice counts two successes twice. The events overlap.
+```
+
+**Explore further** — See [probabilities for repeated qubit preparations](https://quadriviumpress.com/quantumComputingForTheQuantumCurious/ch-02-what-is-a-qubit/) in *Quantum Computing for the Quantum Curious*.
 
 (check-03)=
 ## Before you move on

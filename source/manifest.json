@@ -80,7 +80,7 @@
       "answers": 138,
       "list_items": 594,
       "source_sha256": "93dd877dadce2a0c8f0bc9908fd2dcc6a91aaccb50774d2466171620a6dfe65b",
-      "markdown_sha256": "214b17766fd2df2197f43f9a1ba310aa395d692f9db09ea31bc2b4c36870e484"
+      "markdown_sha256": "4a767d6fa7065984d724dba5d9f305fa545c9dc7f6351c47147b2acabcfac32f"
     },
     {
       "source": "s07-basic-concepts-of-probability.html",
@@ -93,7 +93,7 @@
       "answers": 77,
       "list_items": 565,
       "source_sha256": "88404f56afaaeb39fda28d20743ef4e5183b5ff2f7f3da23902124f6314e4a0d",
-      "markdown_sha256": "d111571ac4370d850117537342a092f1ee6486e4539ea3d99d8338095de72321"
+      "markdown_sha256": "c44416615a56c3f0852508a0b940c8179e17e22daeec526a253dd528d43ccd92"
     },
     {
       "source": "s08-discrete-random-variables.html",
@@ -132,7 +132,7 @@
       "answers": 57,
       "list_items": 260,
       "source_sha256": "ec48edc114592ffc88297eac714d836d52ff8789a4f325f3807b6b6da25b3025",
-      "markdown_sha256": "d4eecd6d3a65114e42834bc8a72d5ae13060c60540af4f1be64915cb2938e049"
+      "markdown_sha256": "0ccca227e5f513662b5bff442874eb081af91d35bdecea3cd2d7cc7f1ede53e8"
     },
     {
       "source": "s11-estimation.html",

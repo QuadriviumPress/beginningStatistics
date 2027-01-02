@@ -2,7 +2,7 @@
 
 # Chapter 2 Descriptive Statistics
 
-Practice by topic · [2.1 Three Popular Data Displays](#practice-2-1) · [2.2 Measures of Central Location](#practice-2-2) · [2.3 Measures of Variability](#practice-2-3) · [2.4 Relative Position of Data](#practice-2-4) · [2.5 The Empirical Rule and Chebyshev's Theorem](#practice-2-5) · [Before you move on](#check-02)
+Practice by topic · [2.1 Three Popular Data Displays](#practice-2-1) · [2.2 Measures of Central Location](#practice-2-2) · [2.3 Measures of Variability](#practice-2-3) · [2.4 Relative Position of Data](#practice-2-4) · [2.5 The Empirical Rule and Chebyshev's Theorem](#practice-2-5) · [An unusually large reading](#worked-02) · [Before you move on](#check-02)
 
 ```{admonition} What is the median of 2, 4, 7 and 19?
 :class: dropdown qp-review qp-chapter
@@ -2610,6 +2610,27 @@ Solution:
 [^stats-17]: Of a data set, the difference between the first and third quartiles.
 
 [^stats-18]: Of a measurement *x*, the distance of *x* from the mean in units of standard deviation.
+
+(worked-02)=
+## An unusually large reading
+
+**Quick reference** — The mean uses every value. The median uses the middle rank or the average of the two middle ranks.
+
+```{admonition} Worked example
+**Problem** — A counter records 9, 10, 11, 12 and 58 events in equal intervals. How do the centers compare?
+
+**Strategy** — Order the data before identifying the middle observation.
+
+**Solution** — The total is 100, so the mean is 20. The third reading gives a median of 11.
+
+**Check** — Replace 58 with 13. The mean falls to 11 and the median stays at 11.
+```
+
+```{warning} Common mistake
+An extreme value can reveal a real change. Check the measurement record before excluding it.
+```
+
+**Explore further** — See [counting statistics in the laboratory](https://quadriviumpress.com/modernPhysicsLab/exp-13-counting-statistics-and-half-life/) in *Modern Physics Laboratory*.
 
 (check-02)=
 ## Before you move on

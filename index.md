@@ -14,6 +14,8 @@ Begin with [Introduction](chapters/ch-01-introduction.md), then work through [De
 
 Use the [statistical reference tables](appendices/appendix.md) when a worked example or exercise calls for a binomial, normal, t, chi-square, or F-distribution table. Answer sections expand when selected; the source supplies selected answers and leaves some numbered answer slots empty.
 
+**Worked examples** · [An unusually large reading](chapters/ch-02-descriptive-statistics.md#worked-02) · [Two independent trials](chapters/ch-03-basic-concepts-of-probability.md#worked-03) · [Precision of an average](chapters/ch-06-sampling-distributions.md#worked-06)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

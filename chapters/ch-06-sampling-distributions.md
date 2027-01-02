@@ -2,7 +2,7 @@
 
 # Chapter 6 Sampling Distributions
 
-Practice by topic · [6.1 The Mean and Standard Deviation of the Sample Mean](#practice-6-1) · [6.2 The Sampling Distribution of the Sample Mean](#practice-6-2) · [6.3 The Sample Proportion](#practice-6-3) · [Before you move on](#check-06)
+Practice by topic · [6.1 The Mean and Standard Deviation of the Sample Mean](#practice-6-1) · [6.2 The Sampling Distribution of the Sample Mean](#practice-6-2) · [6.3 The Sample Proportion](#practice-6-3) · [Precision of an average](#worked-06) · [Before you move on](#check-06)
 
 ```{admonition} What varies across repeated samples of the same size?
 :class: dropdown qp-review qp-chapter
@@ -897,6 +897,27 @@ Solution
 [^stats-4]: The number about which proportions computed from samples of the same size center.
 
 [^stats-5]: A measure of the variability of proportions computed from samples of the same size.
+
+(worked-06)=
+## Precision of an average
+
+**Quick reference** — For independent measurements with common standard deviation $\sigma$, the standard error of their mean is $\sigma/\sqrt{n}$.
+
+```{admonition} Worked example
+**Problem** — Individual timings have a standard deviation of 12 ns. What is the standard error for 36 timings?
+
+**Strategy** — Use the square root of the number of independent readings.
+
+**Solution** — Divide 12 ns by 6 to obtain 2 ns.
+
+**Check** — With only nine readings the error would be 4 ns. Four times the data halve the error.
+```
+
+```{warning} Common mistake
+A fixed clock offset survives averaging. The standard error describes random scatter.
+```
+
+**Explore further** — See [timing a light pulse](https://quadriviumpress.com/modernPhysicsLab/exp-02-speed-of-light/) in *Modern Physics Laboratory*.
 
 (check-06)=
 ## Before you move on
